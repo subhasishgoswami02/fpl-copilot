@@ -1,0 +1,619 @@
+{
+ "run_id": "0cf586cd128a",
+ "created_utc": "2026-12-25T12:41:42+00:00",
+ "deadline_utc": "2026-12-26T11:00:00Z",
+ "decision": {
+  "event": 17,
+  "mode": "balanced",
+  "free_transfers": 5,
+  "action": "transfer",
+  "transfer": {
+   "out": 295,
+   "in": 582,
+   "delta_horizon_ev": 30.37,
+   "out_ev": 0.0,
+   "in_ev": 30.37,
+   "cost_change": -2
+  },
+  "alternatives": [
+   {
+    "out": 295,
+    "in": 582,
+    "delta_horizon_ev": 30.37,
+    "out_ev": 0.0,
+    "in_ev": 30.37,
+    "cost_change": -2
+   },
+   {
+    "out": 79,
+    "in": 582,
+    "delta_horizon_ev": 20.75,
+    "out_ev": 9.62,
+    "in_ev": 30.37,
+    "cost_change": -14
+   },
+   {
+    "out": 295,
+    "in": 632,
+    "delta_horizon_ev": 15.79,
+    "out_ev": 0.0,
+    "in_ev": 15.79,
+    "cost_change": -6
+   },
+   {
+    "out": 399,
+    "in": 95,
+    "delta_horizon_ev": 14.54,
+    "out_ev": 2.75,
+    "in_ev": 17.29,
+    "cost_change": -10
+   },
+   {
+    "out": 295,
+    "in": 347,
+    "delta_horizon_ev": 13.54,
+    "out_ev": 0.0,
+    "in_ev": 13.54,
+    "cost_change": -3
+   }
+  ],
+  "roll_rationale": null,
+  "captain": 453,
+  "vice_captain": 411,
+  "differential_captain": 539,
+  "xi": [
+   529,
+   115,
+   539,
+   279,
+   453,
+   366,
+   411,
+   40,
+   391,
+   79,
+   94
+  ],
+  "bench_order": [
+   1,
+   399,
+   8,
+   295
+  ],
+  "predicted_points": {
+   "ev": 61.0,
+   "p10": 48.1,
+   "p90": 73.9
+  },
+  "squad_predictions": [
+   {
+    "player_id": 1,
+    "ev": 3.34,
+    "p10": 1.16,
+    "p90": 6.54,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 3.08,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 8,
+    "ev": 1.03,
+    "p10": 0.0,
+    "p90": 2.65,
+    "detail": {
+     "exp_minutes": 32.5,
+     "pp90": 3.9,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   {
+    "player_id": 40,
+    "ev": 4.7,
+    "p10": 1.21,
+    "p90": 9.83,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.33,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 79,
+    "ev": 3.78,
+    "p10": 0.66,
+    "p90": 8.36,
+    "detail": {
+     "exp_minutes": 75.8,
+     "pp90": 4.62,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 94,
+    "ev": 1.86,
+    "p10": 0.22,
+    "p90": 4.26,
+    "detail": {
+     "exp_minutes": 42.2,
+     "pp90": 4.62,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   {
+    "player_id": 115,
+    "ev": 5.81,
+    "p10": 3.17,
+    "p90": 9.7,
+    "detail": {
+     "exp_minutes": 78.0,
+     "pp90": 6.17,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 279,
+    "ev": 4.61,
+    "p10": 1.56,
+    "p90": 9.1,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.99,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 295,
+    "ev": 0.0,
+    "p10": 0.0,
+    "p90": 1.63,
+    "detail": {
+     "exp_minutes": 0.0,
+     "pp90": 8.13,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   {
+    "player_id": 366,
+    "ev": 6.33,
+    "p10": 2.92,
+    "p90": 11.35,
+    "detail": {
+     "exp_minutes": 88.0,
+     "pp90": 6.68,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 391,
+    "ev": 4.09,
+    "p10": 1.6,
+    "p90": 7.76,
+    "detail": {
+     "exp_minutes": 73.5,
+     "pp90": 5.17,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 399,
+    "ev": 1.11,
+    "p10": 0.07,
+    "p90": 2.65,
+    "detail": {
+     "exp_minutes": 26.0,
+     "pp90": 5.76,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   {
+    "player_id": 411,
+    "ev": 7.05,
+    "p10": 3.35,
+    "p90": 12.5,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 7.27,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 453,
+    "ev": 7.13,
+    "p10": 3.79,
+    "p90": 12.05,
+    "detail": {
+     "exp_minutes": 86.2,
+     "pp90": 8.05,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 529,
+    "ev": 3.83,
+    "p10": 1.65,
+    "p90": 7.04,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 3.95,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   {
+    "player_id": 539,
+    "ev": 4.7,
+    "p10": 1.65,
+    "p90": 9.19,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.84,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   }
+  ],
+  "pred_by_id": {
+   "1": {
+    "player_id": 1,
+    "ev": 3.34,
+    "p10": 1.16,
+    "p90": 6.54,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 3.08,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "8": {
+    "player_id": 8,
+    "ev": 1.03,
+    "p10": 0.0,
+    "p90": 2.65,
+    "detail": {
+     "exp_minutes": 32.5,
+     "pp90": 3.9,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   "40": {
+    "player_id": 40,
+    "ev": 4.7,
+    "p10": 1.21,
+    "p90": 9.83,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.33,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "79": {
+    "player_id": 79,
+    "ev": 3.78,
+    "p10": 0.66,
+    "p90": 8.36,
+    "detail": {
+     "exp_minutes": 75.8,
+     "pp90": 4.62,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "94": {
+    "player_id": 94,
+    "ev": 1.86,
+    "p10": 0.22,
+    "p90": 4.26,
+    "detail": {
+     "exp_minutes": 42.2,
+     "pp90": 4.62,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   "115": {
+    "player_id": 115,
+    "ev": 5.81,
+    "p10": 3.17,
+    "p90": 9.7,
+    "detail": {
+     "exp_minutes": 78.0,
+     "pp90": 6.17,
+     "fixtures": [
+      {
+       "fdr": 2,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "279": {
+    "player_id": 279,
+    "ev": 4.61,
+    "p10": 1.56,
+    "p90": 9.1,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.99,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "295": {
+    "player_id": 295,
+    "ev": 0.0,
+    "p10": 0.0,
+    "p90": 1.63,
+    "detail": {
+     "exp_minutes": 0.0,
+     "pp90": 8.13,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   "366": {
+    "player_id": 366,
+    "ev": 6.33,
+    "p10": 2.92,
+    "p90": 11.35,
+    "detail": {
+     "exp_minutes": 88.0,
+     "pp90": 6.68,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "391": {
+    "player_id": 391,
+    "ev": 4.09,
+    "p10": 1.6,
+    "p90": 7.76,
+    "detail": {
+     "exp_minutes": 73.5,
+     "pp90": 5.17,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "399": {
+    "player_id": 399,
+    "ev": 1.11,
+    "p10": 0.07,
+    "p90": 2.65,
+    "detail": {
+     "exp_minutes": 26.0,
+     "pp90": 5.76,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": [
+      "rotation_risk_penalty"
+     ]
+    }
+   },
+   "411": {
+    "player_id": 411,
+    "ev": 7.05,
+    "p10": 3.35,
+    "p90": 12.5,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 7.27,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "453": {
+    "player_id": 453,
+    "ev": 7.13,
+    "p10": 3.79,
+    "p90": 12.05,
+    "detail": {
+     "exp_minutes": 86.2,
+     "pp90": 8.05,
+     "fixtures": [
+      {
+       "fdr": 4,
+       "home": true
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "529": {
+    "player_id": 529,
+    "ev": 3.83,
+    "p10": 1.65,
+    "p90": 7.04,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 3.95,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   },
+   "539": {
+    "player_id": 539,
+    "ev": 4.7,
+    "p10": 1.65,
+    "p90": 9.19,
+    "detail": {
+     "exp_minutes": 90.0,
+     "pp90": 4.84,
+     "fixtures": [
+      {
+       "fdr": 3,
+       "home": false
+      }
+     ],
+     "rules_applied": []
+    }
+   }
+  }
+ }
+}
